@@ -1,695 +1,1021 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-<meta name="description" content="Odile Abimana — tech enthusiast, AI builder, data professional, and community advocate based in Kirkland, WA."/>
-<title>Odile Abimana</title>
-<link rel="stylesheet" href="style.css"/>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>"/>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <meta name="description"
+    content="Odile Abimana — tech enthusiast, AI builder, data professional, and community advocate based in Kirkland, WA." />
+  <title>Odile Abimana</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>" />
 </head>
+
 <body>
 
-<!-- NAV -->
-<nav id="nav">
-  <div class="wrap">
-    <div class="nav-row">
-      <a href="#hero" class="nav-logo">Odile <span>Abimana</span></a>
-      <ul class="nav-links">
-        <li><a href="#hero">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#work">Work</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-      <div class="nav-right">
-        <a href="OdileAbimana.pdf" download class="btn btn-gold" style="padding:9px 18px;font-size:.82rem;">Resume ↓</a>
-        <button class="ham" id="hamBtn" aria-label="Menu">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
-    </div>
-  </div>
-</nav>
-
-<nav id="mob-nav">
-  <a href="#hero"     onclick="closeMob()">Home</a>
-  <a href="#about"    onclick="closeMob()">About</a>
-  <a href="#work"     onclick="closeMob()">Work</a>
-  <a href="#projects" onclick="closeMob()">Projects</a>
-  <a href="#contact"  onclick="closeMob()">Contact</a>
-</nav>
-
-<!-- HERO -->
-<section id="hero">
-  <div class="hero-bg"></div>
-  <div class="hero-lines"></div>
-  <div class="wrap">
-    <div class="hero-layout">
-
-      <!-- Copy -->
-      <div class="reveal">
-        <div class="hero-availability">
-          <span class="avail-dot"></span>
-          Open to new opportunities
-        </div>
-
-        <h1 class="hero-name">Odile<br><em>Abimana.</em></h1>
-        <p class="hero-title">CS Graduate &nbsp;·&nbsp; AI Builder &nbsp;·&nbsp; Data Professional &nbsp;·&nbsp; Kirkland, WA</p>
-
-        <p class="hero-bio">
-          I build things with data, AI, and code. Computer Science graduate from Seattle University
-          with a passion for elegant solutions to real problems — from local AI systems to
-          cloud dashboards. Rwandan roots, Pacific Northwest life.
-        </p>
-
-        <div class="hero-ctas">
-          <a href="#projects" class="btn btn-gold">See My Work</a>
-          <a href="#about" class="btn btn-outline">About Me</a>
-          <a href="#contact" class="btn btn-ghost">Say Hello</a>
-        </div>
-
-        <div class="hero-stats">
-          <div>
-            <span class="hstat-n">3+</span>
-            <span class="hstat-l">Years in Tech</span>
-          </div>
-          <div>
-            <span class="hstat-n">3</span>
-            <span class="hstat-l">AI Products Built</span>
-          </div>
-          <div>
-            <span class="hstat-n">3×</span>
-            <span class="hstat-l">Trilingual</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- 3D Scene -->
-      <div class="hero-scene reveal d3">
-        <div class="scene-inner" id="sceneInner">
-          <!-- Rings -->
-          <div class="photo-ring-outer"></div>
-          <div class="photo-ring-inner"></div>
-
-          <!-- Photo -->
-          <div class="photo-circle">
-            <img src="headshot.jpg" alt="Odile Abimana"
-              onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"/>
-            <div class="placeholder" style="display:none">👩🏾‍💻</div>
-          </div>
-
-          <!-- Floating snippets -->
-          <div class="snippet snip-1"><span class="snippet-dot"></span>💡 Problem Solver</div>
-          <div class="snippet snip-2"><span class="snippet-dot"></span>📚 Reader</div>
-          <div class="snippet snip-3"><span class="snippet-dot"></span>⚙️ Tech Enthusiast</div>
-
-          <!-- Decorative dots -->
-          <div class="dot-tl"></div>
-          <div class="dot-tr"></div>
-          <div class="dot-br"></div>
-        </div>
-        <div class="scene-line"></div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ABOUT -->
-<section id="about">
-  <div class="wrap">
-    <div class="about-layout">
-
-      <!-- Left -->
-      <div class="reveal-l">
-        <span class="eyebrow">About Me</span>
-        <h2 style="font-size:clamp(2rem,4vw,3rem);margin-bottom:24px;">Engineer. Builder.<br><em style="color:var(--gold);">Community Person.</em></h2>
-
-        <div class="about-body">
-          <p>I'm a <strong>Computer Science graduate</strong> from Seattle University with a minor in Business Administration, born and raised in <span class="gold">Rwanda</span> and now based in Kirkland, WA. I'm deeply curious about how AI and data can be used to build things that genuinely help people.</p>
-          <p>Over the past few years I've worked across <strong>data engineering, software development, automation, and AI systems</strong> — from Boeing's factory floors to building local-first AI tools from scratch. I love the intersection of technical depth and real-world usefulness.</p>
-          <p>I'm also trilingual — <strong>English, Kinyarwanda, and Kinyamulenge</strong> — which shapes how I think about communication, equity, and reaching people where they are.</p>
-        </div>
-
-        <div class="trait-grid">
-          <div class="trait reveal d1"><div class="trait-ico">🤖</div><div class="trait-title">AI & ML Systems</div><div class="trait-desc">Local LLMs, RAG pipelines, prompt engineering</div></div>
-          <div class="trait reveal d2"><div class="trait-ico">📊</div><div class="trait-title">Data & Analytics</div><div class="trait-desc">SQL, Python, dashboards, pipelines</div></div>
-          <div class="trait reveal d3"><div class="trait-ico">🌍</div><div class="trait-title">Community</div><div class="trait-desc">Refugee support, Congo Peace, NSBE, SWE</div></div>
-          <div class="trait reveal d4"><div class="trait-ico">🎓</div><div class="trait-title">CS + Business</div><div class="trait-desc">Seattle University · B.S. CS · Biz Admin minor</div></div>
-        </div>
-
-        <!-- Hobbies -->
-        <div style="margin-top:32px;">
-          <span class="eyebrow" style="margin-bottom:14px;">Life Outside Work</span>
-          <div class="hobby-row">
-            <span class="hobby-pill hp-piano">🎹 Piano</span>
-            <span class="hobby-pill hp-travel">✈️ Exploring</span>
-            <span class="hobby-pill hp-community">🤝 Community</span>
-            <span class="hobby-pill hp-friends">🫂 Friends</span>
-            <span class="hobby-pill hp-reading">📚 Non-Fiction</span>
-            <span class="hobby-pill hp-ai">🤖 Building AI</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Right -->
-      <div class="reveal-r">
-        <!-- Education -->
-        <div class="edu-block">
-          <div class="edu-degree">B.S. Computer Science</div>
-          <div class="edu-school">Seattle University · Class of 2024</div>
-          <div class="edu-detail">Minor: Business Administration · Seattle, WA</div>
-          <div class="lang-row">
-            <span class="lang-tag">🇺🇸 English</span>
-            <span class="lang-tag">🇷🇼 Kinyarwanda</span>
-            <span class="lang-tag">🇨🇩 Kinyamulenge</span>
-          </div>
-        </div>
-
-        <!-- Skills -->
-        <div style="margin-top:32px;">
-          <div class="skills-title">Skills</div>
-          <div class="skill-tabs">
-            <button class="sk-tab on" onclick="switchSkill('data',this)">Data</button>
-            <button class="sk-tab" onclick="switchSkill('ai',this)">AI & Eng</button>
-            <button class="sk-tab" onclick="switchSkill('product',this)">Product</button>
-          </div>
-          <div id="sk-data" class="sk-panel on">
-            <div class="chips">
-              <span class="chip">SQL</span><span class="chip">Python</span><span class="chip">R</span>
-              <span class="chip">Tableau</span><span class="chip">Power BI</span><span class="chip">Excel</span>
-              <span class="chip">Statistical Analysis</span><span class="chip">Dashboarding</span>
-              <span class="chip">Data Pipelines</span><span class="chip">KPI Monitoring</span>
-            </div>
-          </div>
-          <div id="sk-ai" class="sk-panel">
-            <div class="chips">
-              <span class="chip">Ollama</span><span class="chip">RAG Systems</span>
-              <span class="chip">Prompt Engineering</span><span class="chip">Vector DB</span>
-              <span class="chip">AWS</span><span class="chip">Azure DevOps</span>
-              <span class="chip">React.js</span><span class="chip">Streamlit</span>
-              <span class="chip">API Development</span><span class="chip">Automation</span>
-            </div>
-          </div>
-          <div id="sk-product" class="sk-panel">
-            <div class="chips">
-              <span class="chip">Agile / Scrum</span><span class="chip">RICE Framework</span>
-              <span class="chip">Roadmapping</span><span class="chip">A/B Testing</span>
-              <span class="chip">KPI Definition</span><span class="chip">Stakeholder Mgmt</span>
-              <span class="chip">User Research</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Certifications -->
-        <div style="margin-top:32px;">
-          <span class="eyebrow" style="margin-bottom:14px;">Certifications</span>
-          <div class="cert-grid">
-            <div class="cert-card reveal d1"><div class="cert-ico">🏅</div><div class="cert-name">Certified Scrum Master</div><div class="cert-by">Scrum Alliance</div></div>
-            <div class="cert-card reveal d2"><div class="cert-ico">📗</div><div class="cert-name">Excel Specialist</div><div class="cert-by">Microsoft</div></div>
-            <div class="cert-card reveal d3"><div class="cert-ico">🐍</div><div class="cert-name">Python Certificate</div><div class="cert-by">Coding Dojo</div></div>
-            <div class="cert-card reveal d4"><div class="cert-ico">✦</div><div class="cert-name">Claude 101</div><div class="cert-by">Anthropic</div></div>
-            <div class="cert-card reveal d5" style="grid-column:span 2"><div class="cert-ico">🧠</div><div class="cert-name">AI Fluency: Framework &amp; Foundations</div><div class="cert-by">Anthropic · UCC · HEA · Ringling College</div></div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- WORK -->
-<section id="work">
-  <div class="wrap">
-    <div class="reveal">
-      <span class="eyebrow">Work</span>
-      <h2 style="font-size:clamp(2rem,4vw,3rem);margin-bottom:40px;">Experience &amp; Community</h2>
-    </div>
-
-    <div class="work-tabs reveal">
-      <button class="w-tab on" onclick="switchWork('tech',this)">Professional Experience</button>
-      <button class="w-tab" onclick="switchWork('community',this)">Community &amp; Social Impact</button>
-    </div>
-
-    <!-- Tech Experience -->
-    <div id="w-tech" class="w-panel on">
-      <div class="timeline">
-
-        <div class="t-entry reveal d1">
-          <div class="t-dot"></div>
-          <div class="t-card">
-            <div class="t-head">
-              <div>
-                <div class="t-role">Project Engineer — Contractor <span class="t-type tt">Tech</span></div>
-                <div class="t-co">Caprock Global Solutions · Oklahoma City, OK</div>
-              </div>
-              <div class="t-date">Jun 2025 – Nov 2025</div>
-            </div>
-            <div class="t-bullets">
-              <div class="t-b">Applied data-driven time-motion analysis to identify workflow trends, reducing operational redundancy by <span class="imp">↓10%</span>.</div>
-              <div class="t-b">Delivered KPI-focused process improvement recommendations, optimizing scheduling and delivery timelines.</div>
-              <div class="t-b">Partnered with cross-functional stakeholders to streamline data collection and reporting workflows.</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="t-entry reveal d2">
-          <div class="t-dot"></div>
-          <div class="t-card">
-            <div class="t-head">
-              <div>
-                <div class="t-role">Software Engineer — Data &amp; Reporting <span class="t-type tt">Tech</span></div>
-                <div class="t-co">Archdiocese of Seattle · Seattle, WA</div>
-              </div>
-              <div class="t-date">Sep 2023 – Jun 2024</div>
-            </div>
-            <div class="t-bullets">
-              <div class="t-b">Queried and analyzed datasets using SQL, enabling <span class="imp">+30% faster</span> business decision-making for leadership.</div>
-              <div class="t-b">Built a cloud-based KPI dashboard (React.js + AWS) translating complex data into clear stakeholder-ready reports.</div>
-              <div class="t-b">Cleaned and transformed data from multiple sources, ensuring accuracy across all reporting pipelines.</div>
-              <div class="t-b">Defined KPIs with cross-functional stakeholders and monitored them through automated data workflows.</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="t-entry reveal d3">
-          <div class="t-dot"></div>
-          <div class="t-card">
-            <div class="t-head">
-              <div>
-                <div class="t-role">IT &amp; Data Analyst Intern <span class="t-type tt">Tech</span></div>
-                <div class="t-co">Boeing · Everett, WA</div>
-              </div>
-              <div class="t-date">Jun 2023 – Aug 2023</div>
-            </div>
-            <div class="t-bullets">
-              <div class="t-b">Automated updates for <span class="imp">1,000+</span> factory workstations, improving operational efficiency by <span class="imp">+30%</span>.</div>
-              <div class="t-b">Identified performance trends via Azure DevOps, reducing system downtime by <span class="imp">↓15%</span>.</div>
-              <div class="t-b">Built Python automation scripts that accelerated routine data processes by <span class="imp">+25%</span>.</div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-
-    <!-- Community -->
-    <div id="w-community" class="w-panel">
-      <div class="impact-banner reveal">
-        <div class="impact-stat"><span class="impact-n">3+</span><span class="impact-l">Years of service</span></div>
-        <div class="impact-stat"><span class="impact-n">130+</span><span class="impact-l">Event guests coordinated</span></div>
-        <div class="impact-stat"><span class="impact-n">3×</span><span class="impact-l">Languages to reach families</span></div>
-      </div>
-
-      <div class="timeline">
-
-        <div class="t-entry reveal d1">
-          <div class="t-dot" style="border-color:var(--gold2);"></div>
-          <div class="t-card">
-            <div class="t-head">
-              <div>
-                <div class="t-role">Refugee Resettlement Volunteer <span class="t-type tv">Volunteer</span></div>
-                <div class="t-co">World Relief &amp; Belpres Church · Kirkland / Bellevue, WA</div>
-              </div>
-              <div class="t-date">Ongoing</div>
-            </div>
-            <div class="t-bullets">
-              <div class="t-b">Support newly arrived refugee families with housing resources, education enrollment, job search, and community integration — bridging gaps in formal services through direct, ongoing relationships.</div>
-              <div class="t-b">Leverage trilingual capability (English, Kinyarwanda, Kinyamulenge) to reach families that English-only services cannot, removing barriers at one of the highest-need moments of people's lives.</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="t-entry reveal d2">
-          <div class="t-dot" style="border-color:var(--gold2);"></div>
-          <div class="t-card">
-            <div class="t-head">
-              <div>
-                <div class="t-role">Annual Event Planner <span class="t-type tv">Volunteer</span></div>
-                <div class="t-co">Congo Peace Non-Profit Organization · Bellevue, WA</div>
-              </div>
-              <div class="t-date">2023 – Present</div>
-            </div>
-            <div class="t-bullets">
-              <div class="t-b">Lead end-to-end planning of the annual <strong>"Spirit of Congo"</strong> fundraising event (<span class="imp">130+ guests</span>) — managing vendors, logistics, timelines, and on-site coordination under pressure with limited resources.</div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- Affiliations -->
-      <div style="margin-top:40px;padding:24px 28px;background:var(--white);border:1px solid var(--rule2);border-radius:var(--r2);" class="reveal">
-        <span class="eyebrow" style="margin-bottom:14px;">Affiliations</span>
-        <div style="display:flex;flex-wrap:wrap;gap:10px;">
-          <span class="chip">⛪ Bellevue Presbyterian Church</span>
-          <span class="chip">⚙️ NSBE</span>
-          <span class="chip">👩‍💻 SWE</span>
-          <span class="chip">🌐 AnitaB.org</span>
-          <span class="chip">🎤 Grace Hopper Conference</span>
-        </div>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- PROJECTS -->
-<section id="projects">
-  <div class="wrap">
-    <div class="reveal">
-      <span class="eyebrow">Projects</span>
-      <h2 style="font-size:clamp(2rem,4vw,3rem);margin-bottom:10px;">Things I've Built</h2>
-      <p style="color:var(--muted);font-size:.95rem;max-width:480px;font-weight:300;">AI tools, data platforms, and product explorations — built to solve real problems.</p>
-    </div>
-
-    <div class="proj-list">
-
-      <!-- Luxa AI -->
-      <div class="proj-card reveal d1">
-        <div class="proj-inner">
-          <div class="proj-body">
-            <span class="proj-badge pb-ai">🤖 AI Product</span>
-            <h3 class="proj-title">Luxa AI — Local AI Marketing Platform</h3>
-            <p class="proj-desc">End-to-end, locally powered AI platform that generates luxury ecommerce video ads, voiceovers, and short-form social content for Shopify products. Built privacy-first with zero cloud API cost.</p>
-            <div class="proj-nums">
-              <div><span class="pn-v">100%</span><span class="pn-l">Local inference</span></div>
-              <div><span class="pn-v">6-step</span><span class="pn-l">AI pipeline</span></div>
-              <div><span class="pn-v">$0</span><span class="pn-l">API cost</span></div>
-            </div>
-            <div class="proj-tags">
-              <span class="ptag">Python</span><span class="ptag">Ollama</span><span class="ptag">Streamlit</span>
-              <span class="ptag">Prompt Engineering</span><span class="ptag">TTS</span>
-            </div>
-            <div style="display:flex;gap:8px;flex-wrap:wrap;">
-              <a href="https://github.com/OdileAby" target="_blank" rel="noopener" class="btn btn-outline" style="font-size:.8rem;padding:8px 16px;">GitHub →</a>
-              <button class="btn btn-ghost" style="font-size:.8rem;padding:8px 16px;" onclick="toggleExpand('luxa-x',this)">Details ↓</button>
-            </div>
-          </div>
-          <div class="proj-visual">
-            <div class="proj-visual-inner">
-              <div style="text-align:center;margin-bottom:14px;">
-                <div style="font-weight:700;font-size:1rem;color:var(--cream);">Luxa AI ✨</div>
-                <div style="font-size:.7rem;color:rgba(247,242,232,.4);margin-top:3px;">Create viral AI video ads</div>
-              </div>
-              <div style="display:flex;flex-direction:column;gap:6px;">
-                <div style="background:rgba(247,242,232,.05);border:1px solid rgba(247,242,232,.1);border-radius:5px;padding:7px 10px;font-size:.7rem;color:rgba(247,242,232,.4);">Product Name</div>
-                <div style="background:rgba(247,242,232,.08);border:1px solid rgba(247,242,232,.15);border-radius:5px;padding:7px 10px;font-size:.72rem;color:var(--cream2);">stanley water bottle</div>
-                <div style="background:rgba(247,242,232,.05);border:1px solid rgba(247,242,232,.1);border-radius:5px;padding:7px 10px;font-size:.7rem;color:rgba(247,242,232,.4);">Target Audience</div>
-                <div style="background:rgba(247,242,232,.08);border:1px solid rgba(247,242,232,.15);border-radius:5px;padding:7px 10px;font-size:.72rem;color:var(--cream2);">gym lovers</div>
-                <div style="background:var(--gold);border-radius:5px;padding:8px;text-align:center;font-size:.75rem;color:var(--navy);font-weight:700;margin-top:4px;cursor:pointer;">Generate Full Video Ad</div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="proj-expand" id="luxa-x">
-          <div class="proj-expand-inner">
-            <div class="pe-col"><h4>Features</h4><ul><li>AI script generation via local LLM</li><li>Text-to-speech voiceover pipeline</li><li>Automated video with transitions</li><li>Shopify product image workflow</li><li>TikTok &amp; Instagram output</li></ul></div>
-            <div class="pe-col"><h4>Architecture</h4><ul><li>Ollama — local CPU inference</li><li>Zero cloud dependency</li><li>Streamlit UI for non-technical users</li><li>Python automation backend</li><li>Modular 6-step pipeline</li></ul></div>
-            <div class="pe-col"><h4>Why it matters</h4><ul><li>Eliminates monthly API costs</li><li>Full video ad in minutes</li><li>100% private — data stays local</li><li>Built for Shopify micro-brands</li></ul></div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Lumina AI -->
-      <div class="proj-card reveal d2">
-        <div class="proj-inner">
-          <div class="proj-body">
-            <span class="proj-badge pb-ai">🧠 AI Product</span>
-            <h3 class="proj-title">Lumina AI — Document Intelligence Assistant</h3>
-            <p class="proj-desc">Privacy-first AI document assistant — upload a PDF, get intelligent summaries, and ask natural language questions answered directly from the document via a full 9-step RAG pipeline running entirely offline.</p>
-            <div class="proj-nums">
-              <div><span class="pn-v">9-step</span><span class="pn-l">RAG pipeline</span></div>
-              <div><span class="pn-v">Local</span><span class="pn-l">LLM inference</span></div>
-              <div><span class="pn-v">100%</span><span class="pn-l">Private</span></div>
-            </div>
-            <div class="proj-tags">
-              <span class="ptag">Python</span><span class="ptag">Ollama</span><span class="ptag">RAG</span>
-              <span class="ptag">Embeddings</span><span class="ptag">Vector DB</span><span class="ptag">Streamlit</span>
-            </div>
-            <div style="display:flex;gap:8px;flex-wrap:wrap;">
-              <a href="https://github.com/OdileAby" target="_blank" rel="noopener" class="btn btn-outline" style="font-size:.8rem;padding:8px 16px;">GitHub →</a>
-              <button class="btn btn-ghost" style="font-size:.8rem;padding:8px 16px;" onclick="toggleExpand('lumina-x',this)">Details ↓</button>
-            </div>
-          </div>
-          <div class="proj-visual">
-            <div class="proj-visual-inner">
-              <div style="text-align:center;margin-bottom:12px;">
-                <div style="font-weight:700;font-size:1rem;color:var(--cream);">Lumina 📚</div>
-                <div style="font-size:.68rem;color:rgba(247,242,232,.4);">Your AI study assistant</div>
-              </div>
-              <div style="background:rgba(201,151,58,.1);border:1px solid rgba(201,151,58,.25);border-radius:5px;padding:8px;font-size:.7rem;color:var(--gold2);margin-bottom:7px;">Upload a PDF</div>
-              <div style="background:rgba(247,242,232,.06);border:1px solid rgba(247,242,232,.1);border-radius:5px;padding:8px;font-size:.7rem;color:var(--cream2);margin-bottom:7px;">What did Odile study in college?</div>
-              <div style="background:rgba(201,151,58,.08);border:1px solid rgba(201,151,58,.2);border-radius:4px;padding:5px 8px;font-size:.68rem;color:var(--gold2);margin-bottom:5px;">PDF loaded ✓</div>
-              <div style="background:rgba(247,242,232,.04);border-radius:5px;padding:10px;font-size:.68rem;color:rgba(247,242,232,.6);line-height:1.5;"><span style="color:var(--cream);font-weight:600;">Answer: </span>B.S. Computer Science at Seattle University with a minor in Business Administration.</div>
-            </div>
-          </div>
-        </div>
-        <div class="proj-expand" id="lumina-x">
-          <div class="proj-expand-inner">
-            <div class="pe-col"><h4>Pipeline</h4><ul><li>PDF Upload → Text Extraction</li><li>Text chunking (overlapping)</li><li>Embedding generation</li><li>Semantic search on question</li><li>Local LLM → Answer display</li></ul></div>
-            <div class="pe-col"><h4>Architecture</h4><ul><li>Ollama local LLM inference</li><li>Vector DB for retrieval</li><li>Sentence embedding pipeline</li><li>Streamlit interactive frontend</li><li>No cloud dependency</li></ul></div>
-            <div class="pe-col"><h4>Use Cases</h4><ul><li>Document Q&amp;A for research</li><li>PDF summarization for students</li><li>Privacy-compliant enterprise use</li><li>Legal / HR document analysis</li></ul></div>
-          </div>
-        </div>
-      </div>
-
-      <!-- YouTube PM Case Study -->
-      <div class="proj-card reveal d3">
-        <div class="proj-inner">
-          <div class="proj-body">
-            <span class="proj-badge pb-pm">📋 PM Case Study</span>
-            <h3 class="proj-title">YouTube Discovery Optimization</h3>
-            <p class="proj-desc">A product management case study on how YouTube's algorithm buries subscribed content. Designed "Smart Subscription Feed v2" with RICE-scored prioritization, 4 user personas, A/B test roadmap, and projected impact metrics.</p>
-            <div class="proj-nums">
-              <div><span class="pn-v">+25%</span><span class="pn-l">Subscription CTR</span></div>
-              <div><span class="pn-v">+30%</span><span class="pn-l">Creator reach</span></div>
-              <div><span class="pn-v">162</span><span class="pn-l">RICE score</span></div>
-            </div>
-            <div class="proj-tags">
-              <span class="ptag">RICE</span><span class="ptag">User Segmentation</span>
-              <span class="ptag">A/B Testing</span><span class="ptag">Roadmapping</span>
-            </div>
-            <div style="display:flex;gap:8px;">
-              <button class="btn btn-outline" style="font-size:.8rem;padding:8px 16px;" onclick="toggleExpand('yt-x',this)">View Details ↓</button>
-            </div>
-          </div>
-          <div class="proj-visual">
-            <div class="proj-visual-inner" style="text-align:center;">
-              <div style="font-weight:900;font-size:1.2rem;color:var(--cream);margin-bottom:4px;">YouTube Content Discovery</div>
-              <div style="font-weight:900;font-size:1rem;color:#ef4444;margin-bottom:16px;">IS BROKEN</div>
-              <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
-                <div style="background:rgba(247,242,232,.05);border-radius:7px;padding:10px;"><div style="font-weight:800;font-size:1rem;color:#ef4444;">2B+</div><div style="font-size:.66rem;color:rgba(247,242,232,.4);">Monthly Users</div></div>
-                <div style="background:rgba(247,242,232,.05);border-radius:7px;padding:10px;"><div style="font-weight:800;font-size:1rem;color:#ef4444;">70%</div><div style="font-size:.66rem;color:rgba(247,242,232,.4);">Algorithm Views</div></div>
-                <div style="background:rgba(247,242,232,.05);border-radius:7px;padding:10px;"><div style="font-weight:800;font-size:1rem;color:var(--gold2);">+25%</div><div style="font-size:.66rem;color:rgba(247,242,232,.4);">Sub CTR</div></div>
-                <div style="background:rgba(247,242,232,.05);border-radius:7px;padding:10px;"><div style="font-weight:800;font-size:1rem;color:var(--gold2);">12wk</div><div style="font-size:.66rem;color:rgba(247,242,232,.4);">Roadmap</div></div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="proj-expand" id="yt-x">
-          <div class="proj-expand-inner">
-            <div class="pe-col"><h4>Problem</h4><ul><li>70% views from algorithm, not subscriptions</li><li>Creators see 50–90% subscription view drops</li><li>Users feel stuck in engagement loops</li><li>Niche content buried by mainstream</li></ul></div>
-            <div class="pe-col"><h4>Solution</h4><ul><li>Smart Subscription Feed v2</li><li>Priority Inbox for top subscriptions</li><li>Feed Filters: Subs Only, No Shorts</li><li>Engagement Weighting by watch history</li><li>Transparency: "Why am I seeing this?"</li></ul></div>
-            <div class="pe-col"><h4>Methodology</h4><ul><li>4 user segments identified</li><li>RICE score: 162 (P0 priority)</li><li>3 solutions with tradeoff analysis</li><li>12-week delivery roadmap</li><li>North Star: Subscription CTR +25%</li></ul></div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Vitality Dashboard -->
-      <div class="proj-card reveal d4">
-        <div class="proj-inner">
-          <div class="proj-body">
-            <span class="proj-badge pb-data">📊 Data Engineering</span>
-            <h3 class="proj-title">Vitality Dashboard — Archdiocese of Seattle</h3>
-            <p class="proj-desc">Cloud-based KPI dashboard built for the Archdiocese of Seattle's bi-annual data collection, translating complex multi-source data into clear stakeholder reports — enabling leadership to make faster, better-informed decisions.</p>
-            <div class="proj-nums">
-              <div><span class="pn-v">+30%</span><span class="pn-l">Faster decisions</span></div>
-              <div><span class="pn-v">AWS</span><span class="pn-l">Cloud hosted</span></div>
-            </div>
-            <div class="proj-tags">
-              <span class="ptag">React.js</span><span class="ptag">AWS</span><span class="ptag">SQL</span>
-              <span class="ptag">Data Pipelines</span><span class="ptag">KPI Design</span>
-            </div>
-            <div style="display:flex;gap:8px;">
-              <a href="https://github.com/OdileAby" target="_blank" rel="noopener" class="btn btn-outline" style="font-size:.8rem;padding:8px 16px;">GitHub →</a>
-            </div>
-          </div>
-          <div class="proj-visual" style="align-items:center;justify-content:center;">
-            <div style="text-align:center;padding:32px;">
-              <div style="font-size:2.5rem;margin-bottom:12px;">📈</div>
-              <div style="font-weight:600;font-size:.95rem;color:var(--gold2);margin-bottom:6px;">Vitality Dashboard</div>
-              <div style="font-size:.78rem;color:rgba(247,242,232,.4);max-width:180px;margin:0 auto;line-height:1.5;">React.js + AWS + SQL cloud reporting platform</div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact">
-  <div class="wrap">
-    <div class="contact-layout">
-
-      <div class="reveal-l">
-        <span class="eyebrow">Contact</span>
-        <h2 class="contact-heading">Let's build<br><em style="font-style:italic;color:var(--gold2);">something together.</em></h2>
-        <p class="contact-sub">Based in Kirkland, WA — open to new opportunities, collaborations, and conversations. I typically respond within 24 hours.</p>
-
-        <div class="clinks">
-          <a href="mailto:abimanaodile10@gmail.com" class="clink">
-            <div class="clink-ico">✉️</div>
-            <div><div class="clink-lbl">Email</div><div class="clink-val">abimanaodile10@gmail.com</div></div>
-          </a>
-          <a href="https://linkedin.com/in/odile-abimana-450506158" target="_blank" rel="noopener" class="clink">
-            <div class="clink-ico">💼</div>
-            <div><div class="clink-lbl">LinkedIn</div><div class="clink-val">linkedin.com/in/odile-abimana</div></div>
-          </a>
-          <a href="https://github.com/OdileAby" target="_blank" rel="noopener" class="clink">
-            <div class="clink-ico">👾</div>
-            <div><div class="clink-lbl">GitHub</div><div class="clink-val">github.com/OdileAby</div></div>
-          </a>
-          <a href="OdileAbimana.pdf" download class="clink">
-            <div class="clink-ico">📄</div>
-            <div><div class="clink-lbl">Resume</div><div class="clink-val">Download PDF</div></div>
-          </a>
-        </div>
-      </div>
-
-      <div class="reveal-r">
-        <form class="cform" action="https://formspree.io/f/xnjyyydl" method="POST" onsubmit="handleForm(event)">
-          <div class="cform-head">Send a message</div>
-          <p class="cform-sub">Drop me a note — I'd love to connect.</p>
-          <div class="frow">
-            <div class="fg"><label>Name</label><input class="fi" type="text" name="name" placeholder="Your name" required/></div>
-            <div class="fg"><label>Email</label><input class="fi" type="email" name="email" placeholder="your@email.com" required/></div>
-          </div>
-          <div class="fg"><label>Subject</label><input class="fi" type="text" name="subject" placeholder="What's this about?"/></div>
-          <div class="fg"><label>Message</label><textarea class="fi" name="message" placeholder="Tell me more..."></textarea></div>
-          <button type="submit" class="btn btn-gold" style="width:100%;justify-content:center;padding:13px;">
-            Send Message →
+  <!-- NAV -->
+  <nav id="nav">
+    <div class="wrap">
+      <div class="nav-row">
+        <a href="#hero" class="nav-logo">Odile <span>Abimana</span></a>
+        <ul class="nav-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+          <a href="OdileAbimana.pdf" download class="btn btn-gold" style="padding:9px 18px;font-size:.82rem;">Resume
+            ↓</a>
+          <button class="ham" id="hamBtn" aria-label="Menu">
+            <span></span><span></span><span></span>
           </button>
-          <div class="form-ok" id="fok">✓ Sent! I'll be in touch soon.</div>
-        </form>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <nav id="mob-nav">
+    <a href="#hero" onclick="closeMob()">Home</a>
+    <a href="#about" onclick="closeMob()">About</a>
+    <a href="#work" onclick="closeMob()">Work</a>
+    <a href="#projects" onclick="closeMob()">Projects</a>
+    <a href="#contact" onclick="closeMob()">Contact</a>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-lines"></div>
+    <div class="wrap">
+      <div class="hero-layout">
+
+        <!-- Copy -->
+        <div class="reveal">
+          <div class="hero-availability">
+            <span class="avail-dot"></span>
+            Open to new opportunities
+          </div>
+
+          <h1 class="hero-name">Odile<br><em>Abimana.</em></h1>
+          <p class="hero-title">CS Graduate &nbsp;·&nbsp; AI Builder &nbsp;·&nbsp; Data Professional &nbsp;·&nbsp;
+            Kirkland, WA</p>
+
+          <p class="hero-bio">
+            I build things with data, AI, and code. Computer Science graduate from Seattle University
+            with a passion for elegant solutions to real problems — from local AI systems to
+            cloud dashboards. Rwandan roots, Pacific Northwest life.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#projects" class="btn btn-gold">See My Work</a>
+            <a href="#about" class="btn btn-outline">About Me</a>
+            <a href="#contact" class="btn btn-ghost">Say Hello</a>
+          </div>
+
+          <div class="hero-stats">
+            <div>
+              <span class="hstat-n">3+</span>
+              <span class="hstat-l">Years in Tech</span>
+            </div>
+            <div>
+              <span class="hstat-n">3</span>
+              <span class="hstat-l">AI Products Built</span>
+            </div>
+            <div>
+              <span class="hstat-n">3×</span>
+              <span class="hstat-l">Trilingual</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3D Scene -->
+        <div class="hero-scene reveal d3">
+          <div class="scene-inner" id="sceneInner">
+            <!-- Rings -->
+            <div class="photo-ring-outer"></div>
+            <div class="photo-ring-inner"></div>
+
+            <!-- Photo -->
+            <div class="photo-circle">
+              <img src="headshot.jpg" alt="Odile Abimana"
+                onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+              <div class="placeholder" style="display:none">👩🏾‍💻</div>
+            </div>
+
+            <!-- Floating snippets -->
+            <div class="snippet snip-1"><span class="snippet-dot"></span>💡 Problem Solver</div>
+            <div class="snippet snip-2"><span class="snippet-dot"></span>📚 Reader</div>
+            <div class="snippet snip-3"><span class="snippet-dot"></span>⚙️ Tech Enthusiast</div>
+
+            <!-- Decorative dots -->
+            <div class="dot-tl"></div>
+            <div class="dot-tr"></div>
+            <div class="dot-br"></div>
+          </div>
+          <div class="scene-line"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="about-layout">
+
+        <!-- Left -->
+        <div class="reveal-l">
+          <span class="eyebrow">About Me</span>
+          <h2 style="font-size:clamp(2rem,4vw,3rem);margin-bottom:24px;">Engineer. Builder.<br><em
+              style="color:var(--gold);">Community Person.</em></h2>
+
+          <div class="about-body">
+            <p>I'm a <strong>Computer Science graduate</strong> from Seattle University with a minor in Business
+              Administration, born and raised in <span class="gold">Rwanda</span> and now based in Kirkland, WA. I'm
+              deeply curious about how AI and data can be used to build things that genuinely help people.</p>
+            <p>Over the past few years I've worked across <strong>data engineering, software development, automation,
+                and AI systems</strong> — from Boeing's factory floors to building local-first AI tools from scratch. I
+              love the intersection of technical depth and real-world usefulness.</p>
+            <p>I'm also trilingual — <strong>English, Kinyarwanda, and Kinyamulenge</strong> — which shapes how I think
+              about communication, equity, and reaching people where they are.</p>
+          </div>
+
+          <div class="trait-grid">
+            <div class="trait reveal d1">
+              <div class="trait-ico">🤖</div>
+              <div class="trait-title">AI & ML Systems</div>
+              <div class="trait-desc">Local LLMs, RAG pipelines, prompt engineering</div>
+            </div>
+            <div class="trait reveal d2">
+              <div class="trait-ico">📊</div>
+              <div class="trait-title">Data & Analytics</div>
+              <div class="trait-desc">SQL, Python, dashboards, pipelines</div>
+            </div>
+            <div class="trait reveal d3">
+              <div class="trait-ico">🌍</div>
+              <div class="trait-title">Community</div>
+              <div class="trait-desc">Refugee support, Congo Peace, NSBE, SWE</div>
+            </div>
+            <div class="trait reveal d4">
+              <div class="trait-ico">🎓</div>
+              <div class="trait-title">CS + Business</div>
+              <div class="trait-desc">Seattle University · B.S. CS · Biz Admin minor</div>
+            </div>
+          </div>
+
+          <!-- Hobbies -->
+          <div style="margin-top:32px;">
+            <span class="eyebrow" style="margin-bottom:14px;">Life Outside Work</span>
+            <div class="hobby-row">
+              <span class="hobby-pill hp-piano">🎹 Piano</span>
+              <span class="hobby-pill hp-travel">✈️ Exploring</span>
+              <span class="hobby-pill hp-community">🤝 Community</span>
+              <span class="hobby-pill hp-friends">🫂 Friends</span>
+              <span class="hobby-pill hp-reading">📚 Non-Fiction</span>
+              <span class="hobby-pill hp-ai">🤖 Building AI</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right -->
+        <div class="reveal-r">
+          <!-- Education -->
+          <div class="edu-block">
+            <div class="edu-degree">B.S. Computer Science</div>
+            <div class="edu-school">Seattle University · Class of 2024</div>
+            <div class="edu-detail">Minor: Business Administration · Seattle, WA</div>
+            <div class="lang-row">
+              <span class="lang-tag">🇺🇸 English</span>
+              <span class="lang-tag">🇷🇼 Kinyarwanda</span>
+              <span class="lang-tag">🇨🇩 Kinyamulenge</span>
+            </div>
+          </div>
+
+          <!-- Skills -->
+          <div style="margin-top:32px;">
+            <div class="skills-title">Skills</div>
+            <div class="skill-tabs">
+              <button class="sk-tab on" onclick="switchSkill('data',this)">Data</button>
+              <button class="sk-tab" onclick="switchSkill('ai',this)">AI & Eng</button>
+              <button class="sk-tab" onclick="switchSkill('product',this)">Product</button>
+            </div>
+            <div id="sk-data" class="sk-panel on">
+              <div class="chips">
+                <span class="chip">SQL</span><span class="chip">Python</span><span class="chip">R</span>
+                <span class="chip">Tableau</span><span class="chip">Power BI</span><span class="chip">Excel</span>
+                <span class="chip">Statistical Analysis</span><span class="chip">Dashboarding</span>
+                <span class="chip">Data Pipelines</span><span class="chip">KPI Monitoring</span>
+              </div>
+            </div>
+            <div id="sk-ai" class="sk-panel">
+              <div class="chips">
+                <span class="chip">Ollama</span><span class="chip">RAG Systems</span>
+                <span class="chip">Prompt Engineering</span><span class="chip">Vector DB</span>
+                <span class="chip">AWS</span><span class="chip">Azure DevOps</span>
+                <span class="chip">React.js</span><span class="chip">Streamlit</span>
+                <span class="chip">API Development</span><span class="chip">Automation</span>
+              </div>
+            </div>
+            <div id="sk-product" class="sk-panel">
+              <div class="chips">
+                <span class="chip">Agile / Scrum</span><span class="chip">RICE Framework</span>
+                <span class="chip">Roadmapping</span><span class="chip">A/B Testing</span>
+                <span class="chip">KPI Definition</span><span class="chip">Stakeholder Mgmt</span>
+                <span class="chip">User Research</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certifications -->
+          <div style="margin-top:32px;">
+            <span class="eyebrow" style="margin-bottom:14px;">Certifications</span>
+            <div class="cert-grid">
+              <div class="cert-card reveal d1">
+                <div class="cert-ico">🏅</div>
+                <div class="cert-name">Certified Scrum Master</div>
+                <div class="cert-by">Scrum Alliance</div>
+              </div>
+              <div class="cert-card reveal d2">
+                <div class="cert-ico">📗</div>
+                <div class="cert-name">Excel Specialist</div>
+                <div class="cert-by">Microsoft</div>
+              </div>
+              <div class="cert-card reveal d3">
+                <div class="cert-ico">🐍</div>
+                <div class="cert-name">Python Certificate</div>
+                <div class="cert-by">Coding Dojo</div>
+              </div>
+              <div class="cert-card reveal d4">
+                <div class="cert-ico">✦</div>
+                <div class="cert-name">Claude 101</div>
+                <div class="cert-by">Anthropic</div>
+              </div>
+              <div class="cert-card reveal d5" style="grid-column:span 2">
+                <div class="cert-ico">🧠</div>
+                <div class="cert-name">AI Fluency: Framework &amp; Foundations</div>
+                <div class="cert-by">Anthropic · UCC · HEA · Ringling College</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section id="work">
+    <div class="wrap">
+      <div class="reveal">
+        <span class="eyebrow">Work</span>
+        <h2 style="font-size:clamp(2rem,4vw,3rem);margin-bottom:40px;">Experience &amp; Community</h2>
+      </div>
+
+      <div class="work-tabs reveal">
+        <button class="w-tab on" onclick="switchWork('tech',this)">Professional Experience</button>
+        <button class="w-tab" onclick="switchWork('community',this)">Community &amp; Social Impact</button>
+      </div>
+
+      <!-- Tech Experience -->
+      <div id="w-tech" class="w-panel on">
+        <div class="timeline">
+
+          <div class="t-entry reveal d1">
+            <div class="t-dot"></div>
+            <div class="t-card">
+              <div class="t-head">
+                <div>
+                  <div class="t-role">Project Engineer — Contractor <span class="t-type tt">Tech</span></div>
+                  <div class="t-co">Caprock Global Solutions · Oklahoma City, OK</div>
+                </div>
+                <div class="t-date">Jun 2025 – Present</div>
+              </div>
+              <div class="t-bullets">
+                <div class="t-b">Applied data-driven time-motion analysis to identify workflow trends, reducing
+                  operational redundancy by <span class="imp">↓10%</span>.</div>
+                <div class="t-b">Delivered KPI-focused process improvement recommendations, optimizing scheduling and
+                  delivery timelines.</div>
+                <div class="t-b">Partnered with cross-functional stakeholders to streamline data collection and
+                  reporting workflows.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="t-entry reveal d2">
+            <div class="t-dot"></div>
+            <div class="t-card">
+              <div class="t-head">
+                <div>
+                  <div class="t-role">Software Engineer — Data &amp; Reporting <span class="t-type tt">Tech</span></div>
+                  <div class="t-co">Archdiocese of Seattle · Seattle, WA</div>
+                </div>
+                <div class="t-date">Sep 2023 – Jun 2024</div>
+              </div>
+              <div class="t-bullets">
+                <div class="t-b">Queried and analyzed datasets using SQL, enabling <span class="imp">+30% faster</span>
+                  business decision-making for leadership.</div>
+                <div class="t-b">Built a cloud-based KPI dashboard (React.js + AWS) translating complex data into clear
+                  stakeholder-ready reports.</div>
+                <div class="t-b">Cleaned and transformed data from multiple sources, ensuring accuracy across all
+                  reporting pipelines.</div>
+                <div class="t-b">Defined KPIs with cross-functional stakeholders and monitored them through automated
+                  data workflows.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="t-entry reveal d3">
+            <div class="t-dot"></div>
+            <div class="t-card">
+              <div class="t-head">
+                <div>
+                  <div class="t-role">IT &amp; Data Analyst Intern <span class="t-type tt">Tech</span></div>
+                  <div class="t-co">Boeing · Everett, WA</div>
+                </div>
+                <div class="t-date">Jun 2023 – Aug 2023</div>
+              </div>
+              <div class="t-bullets">
+                <div class="t-b">Automated updates for <span class="imp">1,000+</span> factory workstations, improving
+                  operational efficiency by <span class="imp">+30%</span>.</div>
+                <div class="t-b">Identified performance trends via Azure DevOps, reducing system downtime by <span
+                    class="imp">↓15%</span>.</div>
+                <div class="t-b">Built Python automation scripts that accelerated routine data processes by <span
+                    class="imp">+25%</span>.</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Community -->
+      <div id="w-community" class="w-panel">
+        <div class="impact-banner reveal">
+          <div class="impact-stat"><span class="impact-n">3+</span><span class="impact-l">Years of service</span></div>
+          <div class="impact-stat"><span class="impact-n">130+</span><span class="impact-l">Event guests
+              coordinated</span></div>
+          <div class="impact-stat"><span class="impact-n">3×</span><span class="impact-l">Languages to reach
+              families</span></div>
+        </div>
+
+        <div class="timeline">
+
+          <div class="t-entry reveal d1">
+            <div class="t-dot" style="border-color:var(--gold2);"></div>
+            <div class="t-card">
+              <div class="t-head">
+                <div>
+                  <div class="t-role">Refugee Resettlement Volunteer <span class="t-type tv">Volunteer</span></div>
+                  <div class="t-co">World Relief &amp; Belpres Church · Kirkland / Bellevue, WA</div>
+                </div>
+                <div class="t-date">Ongoing</div>
+              </div>
+              <div class="t-bullets">
+                <div class="t-b">Support newly arrived refugee families with housing resources, education enrollment,
+                  job search, and community integration — bridging gaps in formal services through direct, ongoing
+                  relationships.</div>
+                <div class="t-b">Leverage trilingual capability (English, Kinyarwanda, Kinyamulenge) to reach families
+                  that English-only services cannot, removing barriers at one of the highest-need moments of people's
+                  lives.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="t-entry reveal d2">
+            <div class="t-dot" style="border-color:var(--gold2);"></div>
+            <div class="t-card">
+              <div class="t-head">
+                <div>
+                  <div class="t-role">Annual Event Planner <span class="t-type tv">Volunteer</span></div>
+                  <div class="t-co">Congo Peace Non-Profit Organization · Bellevue, WA</div>
+                </div>
+                <div class="t-date">2023 – Present</div>
+              </div>
+              <div class="t-bullets">
+                <div class="t-b">Lead end-to-end planning of the annual <strong>"Spirit of Congo"</strong> fundraising
+                  event (<span class="imp">130+ guests</span>) — managing vendors, logistics, timelines, and on-site
+                  coordination under pressure with limited resources.</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Affiliations -->
+        <div
+          style="margin-top:40px;padding:24px 28px;background:var(--white);border:1px solid var(--rule2);border-radius:var(--r2);"
+          class="reveal">
+          <span class="eyebrow" style="margin-bottom:14px;">Affiliations</span>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <span class="chip">⛪ Bellevue Presbyterian Church</span>
+            <span class="chip">⚙️ NSBE</span>
+            <span class="chip">👩‍💻 SWE</span>
+            <span class="chip">🌐 AnitaB.org</span>
+            <span class="chip">🎤 Grace Hopper Conference</span>
+          </div>
+        </div>
       </div>
 
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- FOOTER -->
-<footer>
-  <div class="wrap">
-    <div class="foot-row">
-      <div class="foot-copy">© 2025 <span>Odile Abimana</span> · Kirkland, WA · Built with curiosity.</div>
-      <nav class="foot-links">
-        <a href="#about">About</a>
-        <a href="#work">Work</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-      </nav>
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="wrap">
+      <div class="reveal">
+        <span class="eyebrow">Projects</span>
+        <h2 style="font-size:clamp(2rem,4vw,3rem);margin-bottom:10px;">Things I've Built</h2>
+        <p style="color:var(--muted);font-size:.95rem;max-width:480px;font-weight:300;">AI tools, data platforms, and
+          product explorations — built to solve real problems.</p>
+      </div>
+
+      <div class="proj-list">
+
+        <!-- JobBuddy -->
+        <div class="proj-card reveal d1">
+          <div class="proj-inner">
+            <div class="proj-body">
+              <span class="proj-badge pb-ai">🤖 AI Product</span>
+              <h3 class="proj-title">JobBuddy — AI Job Application Assistant</h3>
+              <p class="proj-desc">Live full-stack LLM application that scores resume-to-job match, rewrites resumes
+                to surface relevant keywords without fabricating experience, and generates tailored cover letters —
+                with PDF import/export and production cost controls.</p>
+              <ul class="jb-bullets">
+                <li><strong>Deployed &amp; live</strong> — FastAPI + Claude API app on Render, used end-to-end in real
+                  job applications</li>
+                <li><strong>Honest-AI design</strong> — anti-fabrication prompt constraints surface skill gaps instead
+                  of inflating scores</li>
+                <li><strong>Structured LLM outputs</strong> — strict JSON contracts with defensive parsing and automatic
+                  re-scoring pipeline</li>
+                <li><strong>Production hardening</strong> — per-IP rate limiting, input validation caps, and layered
+                  cost protection</li>
+              </ul>
+              <div class="proj-nums">
+                <div><span class="pn-v">Live</span><span class="pn-l">Deployed on Render</span></div>
+                <div><span class="pn-v">4</span><span class="pn-l">LLM endpoints</span></div>
+                <div><span class="pn-v">&lt;$0.02</span><span class="pn-l">Cost per analysis</span></div>
+              </div>
+              <div class="proj-tags">
+                <span class="ptag">Python</span><span class="ptag">FastAPI</span><span class="ptag">Claude API</span>
+                <span class="ptag">Prompt Engineering</span><span class="ptag">pypdf</span><span
+                  class="ptag">reportlab</span>
+              </div>
+              <div class="proj-actions">
+                <a href="https://jobbuddy-2i6k.onrender.com/" target="_blank" rel="noopener"
+                  class="btn btn-outline proj-btn">Live Demo →</a>
+                <a href="https://github.com/OdileAby/jobbuddy" target="_blank" rel="noopener"
+                  class="btn btn-outline proj-btn">GitHub →</a>
+                <button class="btn btn-ghost proj-btn" onclick="toggleExpand('jobbuddy-x',this)">Details ↓</button>
+              </div>
+            </div>
+            <div class="proj-visual">
+              <div class="proj-visual-inner">
+                <div style="text-align:center;margin-bottom:12px;">
+                  <div style="font-weight:700;font-size:1rem;color:#a78bfa;">JobBuddy</div>
+                  <div style="font-size:.68rem;color:rgba(247,242,232,.4);">Your AI job application assistant</div>
+                </div>
+                <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px;">
+                  <div
+                    style="width:44px;height:44px;border-radius:50%;background:#e8a33d;color:#0f1117;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.8rem;flex-shrink:0;">
+                    55%</div>
+                  <div style="font-size:.66rem;color:rgba(247,242,232,.55);line-height:1.4;">Moderate match — strong
+                    Python, missing cloud &amp; DevOps</div>
+                </div>
+                <div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:8px;">
+                  <span
+                    style="background:rgba(52,199,123,.14);color:#34c77b;border-radius:999px;padding:3px 8px;font-size:.62rem;font-weight:500;">Python</span>
+                  <span
+                    style="background:rgba(52,199,123,.14);color:#34c77b;border-radius:999px;padding:3px 8px;font-size:.62rem;font-weight:500;">PostgreSQL</span>
+                  <span
+                    style="background:rgba(242,109,109,.12);color:#f26d6d;border-radius:999px;padding:3px 8px;font-size:.62rem;font-weight:500;">AWS</span>
+                  <span
+                    style="background:rgba(242,109,109,.12);color:#f26d6d;border-radius:999px;padding:3px 8px;font-size:.62rem;font-weight:500;">Kubernetes</span>
+                </div>
+                <div
+                  style="background:rgba(124,108,240,.1);border:1px solid rgba(124,108,240,.3);border-radius:5px;padding:7px;text-align:center;font-size:.7rem;color:#a78bfa;font-weight:600;margin-bottom:8px;">
+                  Tailor my resume</div>
+                <div style="display:flex;align-items:center;justify-content:center;gap:8px;">
+                  <span
+                    style="background:rgba(247,242,232,.08);color:rgba(247,242,232,.5);border-radius:999px;padding:4px 12px;font-size:.72rem;font-weight:700;">55%</span>
+                  <span style="color:rgba(247,242,232,.4);font-size:.75rem;">→</span>
+                  <span
+                    style="background:#34c77b;color:#0b2417;border-radius:999px;padding:4px 12px;font-size:.72rem;font-weight:700;">78%</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+          <div class="proj-expand" id="jobbuddy-x">
+            <div class="proj-expand-inner">
+              <div class="pe-col">
+                <h4>Features</h4>
+                <ul>
+                  <li>Match score with reasoning &amp; skill gaps</li>
+                  <li>PDF resume upload &amp; text extraction</li>
+                  <li>Resume tailoring with before → after score</li>
+                  <li>Cover letter generation</li>
+                  <li>Formatted PDF export</li>
+                </ul>
+              </div>
+              <div class="pe-col">
+                <h4>Engineering</h4>
+                <ul>
+                  <li>Structured JSON outputs with fence-stripping parser</li>
+                  <li>Two-call pipeline: tailor, then re-score via same rubric</li>
+                  <li>slowapi rate limits + Pydantic input caps</li>
+                  <li>XSS-safe rendering of model output</li>
+                  <li>Secrets via env vars, never in repo</li>
+                </ul>
+              </div>
+              <div class="pe-col">
+                <h4>Why it matters</h4>
+                <ul>
+                  <li>Refuses to fabricate skills — gaps shown honestly</li>
+                  <li>Real deployment, not a notebook demo</li>
+                  <li>Cost-bounded by design at three layers</li>
+                  <li>Built solo, end to end, from zero</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Luxa AI -->
+        <div class="proj-card reveal d1">
+          <div class="proj-inner">
+            <div class="proj-body">
+              <span class="proj-badge pb-ai">🤖 AI Product</span>
+              <h3 class="proj-title">Luxa AI — Local AI Marketing Platform</h3>
+              <p class="proj-desc">End-to-end, locally powered AI platform that generates luxury ecommerce video ads,
+                voiceovers, and short-form social content for Shopify products. Built privacy-first with zero cloud API
+                cost.</p>
+              <div class="proj-nums">
+                <div><span class="pn-v">100%</span><span class="pn-l">Local inference</span></div>
+                <div><span class="pn-v">6-step</span><span class="pn-l">AI pipeline</span></div>
+                <div><span class="pn-v">$0</span><span class="pn-l">API cost</span></div>
+              </div>
+              <div class="proj-tags">
+                <span class="ptag">Python</span><span class="ptag">Ollama</span><span class="ptag">Streamlit</span>
+                <span class="ptag">Prompt Engineering</span><span class="ptag">TTS</span>
+              </div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                <a href="https://github.com/OdileAby" target="_blank" rel="noopener" class="btn btn-outline"
+                  style="font-size:.8rem;padding:8px 16px;">GitHub →</a>
+                <button class="btn btn-ghost" style="font-size:.8rem;padding:8px 16px;"
+                  onclick="toggleExpand('luxa-x',this)">Details ↓</button>
+              </div>
+            </div>
+            <div class="proj-visual">
+              <div class="proj-visual-inner">
+                <div style="text-align:center;margin-bottom:14px;">
+                  <div style="font-weight:700;font-size:1rem;color:var(--cream);">Luxa AI ✨</div>
+                  <div style="font-size:.7rem;color:rgba(247,242,232,.4);margin-top:3px;">Create viral AI video ads
+                  </div>
+                </div>
+                <div style="display:flex;flex-direction:column;gap:6px;">
+                  <div
+                    style="background:rgba(247,242,232,.05);border:1px solid rgba(247,242,232,.1);border-radius:5px;padding:7px 10px;font-size:.7rem;color:rgba(247,242,232,.4);">
+                    Product Name</div>
+                  <div
+                    style="background:rgba(247,242,232,.08);border:1px solid rgba(247,242,232,.15);border-radius:5px;padding:7px 10px;font-size:.72rem;color:var(--cream2);">
+                    stanley water bottle</div>
+                  <div
+                    style="background:rgba(247,242,232,.05);border:1px solid rgba(247,242,232,.1);border-radius:5px;padding:7px 10px;font-size:.7rem;color:rgba(247,242,232,.4);">
+                    Target Audience</div>
+                  <div
+                    style="background:rgba(247,242,232,.08);border:1px solid rgba(247,242,232,.15);border-radius:5px;padding:7px 10px;font-size:.72rem;color:var(--cream2);">
+                    gym lovers</div>
+                  <div
+                    style="background:var(--gold);border-radius:5px;padding:8px;text-align:center;font-size:.75rem;color:var(--navy);font-weight:700;margin-top:4px;cursor:pointer;">
+                    Generate Full Video Ad</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="proj-expand" id="luxa-x">
+            <div class="proj-expand-inner">
+              <div class="pe-col">
+                <h4>Features</h4>
+                <ul>
+                  <li>AI script generation via local LLM</li>
+                  <li>Text-to-speech voiceover pipeline</li>
+                  <li>Automated video with transitions</li>
+                  <li>Shopify product image workflow</li>
+                  <li>TikTok &amp; Instagram output</li>
+                </ul>
+              </div>
+              <div class="pe-col">
+                <h4>Architecture</h4>
+                <ul>
+                  <li>Ollama — local CPU inference</li>
+                  <li>Zero cloud dependency</li>
+                  <li>Streamlit UI for non-technical users</li>
+                  <li>Python automation backend</li>
+                  <li>Modular 6-step pipeline</li>
+                </ul>
+              </div>
+              <div class="pe-col">
+                <h4>Why it matters</h4>
+                <ul>
+                  <li>Eliminates monthly API costs</li>
+                  <li>Full video ad in minutes</li>
+                  <li>100% private — data stays local</li>
+                  <li>Built for Shopify micro-brands</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lumina AI -->
+        <div class="proj-card reveal d2">
+          <div class="proj-inner">
+            <div class="proj-body">
+              <span class="proj-badge pb-ai">🧠 AI Product</span>
+              <h3 class="proj-title">Lumina AI — Document Intelligence Assistant</h3>
+              <p class="proj-desc">Privacy-first AI document assistant — upload a PDF, get intelligent summaries, and
+                ask natural language questions answered directly from the document via a full 9-step RAG pipeline
+                running entirely offline.</p>
+              <div class="proj-nums">
+                <div><span class="pn-v">9-step</span><span class="pn-l">RAG pipeline</span></div>
+                <div><span class="pn-v">Local</span><span class="pn-l">LLM inference</span></div>
+                <div><span class="pn-v">100%</span><span class="pn-l">Private</span></div>
+              </div>
+              <div class="proj-tags">
+                <span class="ptag">Python</span><span class="ptag">Ollama</span><span class="ptag">RAG</span>
+                <span class="ptag">Embeddings</span><span class="ptag">Vector DB</span><span
+                  class="ptag">Streamlit</span>
+              </div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                <a href="https://github.com/OdileAby" target="_blank" rel="noopener" class="btn btn-outline"
+                  style="font-size:.8rem;padding:8px 16px;">GitHub →</a>
+                <button class="btn btn-ghost" style="font-size:.8rem;padding:8px 16px;"
+                  onclick="toggleExpand('lumina-x',this)">Details ↓</button>
+              </div>
+            </div>
+            <div class="proj-visual">
+              <div class="proj-visual-inner">
+                <div style="text-align:center;margin-bottom:12px;">
+                  <div style="font-weight:700;font-size:1rem;color:var(--cream);">Lumina 📚</div>
+                  <div style="font-size:.68rem;color:rgba(247,242,232,.4);">Your AI study assistant</div>
+                </div>
+                <div
+                  style="background:rgba(201,151,58,.1);border:1px solid rgba(201,151,58,.25);border-radius:5px;padding:8px;font-size:.7rem;color:var(--gold2);margin-bottom:7px;">
+                  Upload a PDF</div>
+                <div
+                  style="background:rgba(247,242,232,.06);border:1px solid rgba(247,242,232,.1);border-radius:5px;padding:8px;font-size:.7rem;color:var(--cream2);margin-bottom:7px;">
+                  What did Odile study in college?</div>
+                <div
+                  style="background:rgba(201,151,58,.08);border:1px solid rgba(201,151,58,.2);border-radius:4px;padding:5px 8px;font-size:.68rem;color:var(--gold2);margin-bottom:5px;">
+                  PDF loaded ✓</div>
+                <div
+                  style="background:rgba(247,242,232,.04);border-radius:5px;padding:10px;font-size:.68rem;color:rgba(247,242,232,.6);line-height:1.5;">
+                  <span style="color:var(--cream);font-weight:600;">Answer: </span>B.S. Computer Science at Seattle
+                  University with a minor in Business Administration.
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="proj-expand" id="lumina-x">
+            <div class="proj-expand-inner">
+              <div class="pe-col">
+                <h4>Pipeline</h4>
+                <ul>
+                  <li>PDF Upload → Text Extraction</li>
+                  <li>Text chunking (overlapping)</li>
+                  <li>Embedding generation</li>
+                  <li>Semantic search on question</li>
+                  <li>Local LLM → Answer display</li>
+                </ul>
+              </div>
+              <div class="pe-col">
+                <h4>Architecture</h4>
+                <ul>
+                  <li>Ollama local LLM inference</li>
+                  <li>Vector DB for retrieval</li>
+                  <li>Sentence embedding pipeline</li>
+                  <li>Streamlit interactive frontend</li>
+                  <li>No cloud dependency</li>
+                </ul>
+              </div>
+              <div class="pe-col">
+                <h4>Use Cases</h4>
+                <ul>
+                  <li>Document Q&amp;A for research</li>
+                  <li>PDF summarization for students</li>
+                  <li>Privacy-compliant enterprise use</li>
+                  <li>Legal / HR document analysis</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- YouTube PM Case Study -->
+        <div class="proj-card reveal d3">
+          <div class="proj-inner">
+            <div class="proj-body">
+              <span class="proj-badge pb-pm">📋 PM Case Study</span>
+              <h3 class="proj-title">YouTube Discovery Optimization</h3>
+              <p class="proj-desc">A product management case study on how YouTube's algorithm buries subscribed content.
+                Designed "Smart Subscription Feed v2" with RICE-scored prioritization, 4 user personas, A/B test
+                roadmap, and projected impact metrics.</p>
+              <div class="proj-nums">
+                <div><span class="pn-v">+25%</span><span class="pn-l">Subscription CTR</span></div>
+                <div><span class="pn-v">+30%</span><span class="pn-l">Creator reach</span></div>
+                <div><span class="pn-v">162</span><span class="pn-l">RICE score</span></div>
+              </div>
+              <div class="proj-tags">
+                <span class="ptag">RICE</span><span class="ptag">User Segmentation</span>
+                <span class="ptag">A/B Testing</span><span class="ptag">Roadmapping</span>
+              </div>
+              <div style="display:flex;gap:8px;">
+                <button class="btn btn-outline" style="font-size:.8rem;padding:8px 16px;"
+                  onclick="toggleExpand('yt-x',this)">View Details ↓</button>
+              </div>
+            </div>
+            <div class="proj-visual">
+              <div class="proj-visual-inner" style="text-align:center;">
+                <div style="font-weight:900;font-size:1.2rem;color:var(--cream);margin-bottom:4px;">YouTube Content
+                  Discovery</div>
+                <div style="font-weight:900;font-size:1rem;color:#ef4444;margin-bottom:16px;">IS BROKEN</div>
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+                  <div style="background:rgba(247,242,232,.05);border-radius:7px;padding:10px;">
+                    <div style="font-weight:800;font-size:1rem;color:#ef4444;">2B+</div>
+                    <div style="font-size:.66rem;color:rgba(247,242,232,.4);">Monthly Users</div>
+                  </div>
+                  <div style="background:rgba(247,242,232,.05);border-radius:7px;padding:10px;">
+                    <div style="font-weight:800;font-size:1rem;color:#ef4444;">70%</div>
+                    <div style="font-size:.66rem;color:rgba(247,242,232,.4);">Algorithm Views</div>
+                  </div>
+                  <div style="background:rgba(247,242,232,.05);border-radius:7px;padding:10px;">
+                    <div style="font-weight:800;font-size:1rem;color:var(--gold2);">+25%</div>
+                    <div style="font-size:.66rem;color:rgba(247,242,232,.4);">Sub CTR</div>
+                  </div>
+                  <div style="background:rgba(247,242,232,.05);border-radius:7px;padding:10px;">
+                    <div style="font-weight:800;font-size:1rem;color:var(--gold2);">12wk</div>
+                    <div style="font-size:.66rem;color:rgba(247,242,232,.4);">Roadmap</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="proj-expand" id="yt-x">
+            <div class="proj-expand-inner">
+              <div class="pe-col">
+                <h4>Problem</h4>
+                <ul>
+                  <li>70% views from algorithm, not subscriptions</li>
+                  <li>Creators see 50–90% subscription view drops</li>
+                  <li>Users feel stuck in engagement loops</li>
+                  <li>Niche content buried by mainstream</li>
+                </ul>
+              </div>
+              <div class="pe-col">
+                <h4>Solution</h4>
+                <ul>
+                  <li>Smart Subscription Feed v2</li>
+                  <li>Priority Inbox for top subscriptions</li>
+                  <li>Feed Filters: Subs Only, No Shorts</li>
+                  <li>Engagement Weighting by watch history</li>
+                  <li>Transparency: "Why am I seeing this?"</li>
+                </ul>
+              </div>
+              <div class="pe-col">
+                <h4>Methodology</h4>
+                <ul>
+                  <li>4 user segments identified</li>
+                  <li>RICE score: 162 (P0 priority)</li>
+                  <li>3 solutions with tradeoff analysis</li>
+                  <li>12-week delivery roadmap</li>
+                  <li>North Star: Subscription CTR +25%</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Vitality Dashboard -->
+        <div class="proj-card reveal d4">
+          <div class="proj-inner">
+            <div class="proj-body">
+              <span class="proj-badge pb-data">📊 Data Engineering</span>
+              <h3 class="proj-title">Vitality Dashboard — Archdiocese of Seattle</h3>
+              <p class="proj-desc">Cloud-based KPI dashboard built for the Archdiocese of Seattle's bi-annual data
+                collection, translating complex multi-source data into clear stakeholder reports — enabling leadership
+                to make faster, better-informed decisions.</p>
+              <div class="proj-nums">
+                <div><span class="pn-v">+30%</span><span class="pn-l">Faster decisions</span></div>
+                <div><span class="pn-v">AWS</span><span class="pn-l">Cloud hosted</span></div>
+              </div>
+              <div class="proj-tags">
+                <span class="ptag">React.js</span><span class="ptag">AWS</span><span class="ptag">SQL</span>
+                <span class="ptag">Data Pipelines</span><span class="ptag">KPI Design</span>
+              </div>
+              <div style="display:flex;gap:8px;">
+                <a href="https://github.com/OdileAby" target="_blank" rel="noopener" class="btn btn-outline"
+                  style="font-size:.8rem;padding:8px 16px;">GitHub →</a>
+              </div>
+            </div>
+            <div class="proj-visual" style="align-items:center;justify-content:center;">
+              <div style="text-align:center;padding:32px;">
+                <div style="font-size:2.5rem;margin-bottom:12px;">📈</div>
+                <div style="font-weight:600;font-size:.95rem;color:var(--gold2);margin-bottom:6px;">Vitality Dashboard
+                </div>
+                <div style="font-size:.78rem;color:rgba(247,242,232,.4);max-width:180px;margin:0 auto;line-height:1.5;">
+                  React.js + AWS + SQL cloud reporting platform</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
     </div>
-  </div>
-</footer>
+  </section>
 
-<!-- JS -->
-<script>
-// ── Nav scroll ──
-const nav = document.getElementById('nav');
-window.addEventListener('scroll', () => nav.classList.toggle('stuck', window.scrollY > 40), {passive:true});
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact-layout">
 
-// ── Mobile nav ──
-const hamBtn = document.getElementById('hamBtn');
-const mobNav = document.getElementById('mob-nav');
-hamBtn.addEventListener('click', () => {
-  mobNav.classList.toggle('open');
-  document.body.style.overflow = mobNav.classList.contains('open') ? 'hidden' : '';
-});
-function closeMob() { mobNav.classList.remove('open'); document.body.style.overflow = ''; }
+        <div class="reveal-l">
+          <span class="eyebrow">Contact</span>
+          <h2 class="contact-heading">Let's build<br><em style="font-style:italic;color:var(--gold2);">something
+              together.</em></h2>
+          <p class="contact-sub">Based in Kirkland, WA — open to new opportunities, collaborations, and conversations. I
+            typically respond within 24 hours.</p>
 
-// ── 3D headshot tilt on mouse move ──
-const scene = document.getElementById('sceneInner');
-const isMobile = () => window.innerWidth <= 768;
+          <div class="clinks">
+            <a href="mailto:abimanaodile10@gmail.com" class="clink">
+              <div class="clink-ico">✉️</div>
+              <div>
+                <div class="clink-lbl">Email</div>
+                <div class="clink-val">abimanaodile10@gmail.com</div>
+              </div>
+            </a>
+            <a href="https://linkedin.com/in/odile-abimana-450506158" target="_blank" rel="noopener" class="clink">
+              <div class="clink-ico">💼</div>
+              <div>
+                <div class="clink-lbl">LinkedIn</div>
+                <div class="clink-val">linkedin.com/in/odile-abimana</div>
+              </div>
+            </a>
+            <a href="https://github.com/OdileAby" target="_blank" rel="noopener" class="clink">
+              <div class="clink-ico">👾</div>
+              <div>
+                <div class="clink-lbl">GitHub</div>
+                <div class="clink-val">github.com/OdileAby</div>
+              </div>
+            </a>
+            <a href="OdileAbimana.pdf" download class="clink">
+              <div class="clink-ico">📄</div>
+              <div>
+                <div class="clink-lbl">Resume</div>
+                <div class="clink-val">Download PDF</div>
+              </div>
+            </a>
+          </div>
+        </div>
 
-document.addEventListener('mousemove', (e) => {
-  if (isMobile() || !scene) return;
-  const rect = scene.closest('.hero-scene').getBoundingClientRect();
-  const cx = rect.left + rect.width / 2;
-  const cy = rect.top + rect.height / 2;
-  const dx = (e.clientX - cx) / (rect.width / 2);
-  const dy = (e.clientY - cy) / (rect.height / 2);
-  const rotX = dy * -12;
-  const rotY = dx * 12;
-  scene.style.transform = `rotateX(${rotX}deg) rotateY(${rotY}deg)`;
-});
+        <div class="reveal-r">
+          <form class="cform" action="https://formspree.io/f/xnjyyydl" method="POST" onsubmit="handleForm(event)">
+            <div class="cform-head">Send a message</div>
+            <p class="cform-sub">Drop me a note — I'd love to connect.</p>
+            <div class="frow">
+              <div class="fg"><label>Name</label><input class="fi" type="text" name="name" placeholder="Your name"
+                  required /></div>
+              <div class="fg"><label>Email</label><input class="fi" type="email" name="email"
+                  placeholder="your@email.com" required /></div>
+            </div>
+            <div class="fg"><label>Subject</label><input class="fi" type="text" name="subject"
+                placeholder="What's this about?" /></div>
+            <div class="fg"><label>Message</label><textarea class="fi" name="message"
+                placeholder="Tell me more..."></textarea></div>
+            <button type="submit" class="btn btn-gold" style="width:100%;justify-content:center;padding:13px;">
+              Send Message →
+            </button>
+            <div class="form-ok" id="fok">✓ Sent! I'll be in touch soon.</div>
+          </form>
+        </div>
 
-document.addEventListener('mouseleave', () => {
-  if (scene) scene.style.transform = 'rotateX(0deg) rotateY(0deg)';
-});
+      </div>
+    </div>
+  </section>
 
-// ── Skill tabs ──
-function switchSkill(id, btn) {
-  document.querySelectorAll('.sk-panel').forEach(p => p.classList.remove('on'));
-  document.querySelectorAll('.sk-tab').forEach(t => t.classList.remove('on'));
-  document.getElementById('sk-' + id).classList.add('on');
-  btn.classList.add('on');
-}
+  <!-- FOOTER -->
+  <footer>
+    <div class="wrap">
+      <div class="foot-row">
+        <div class="foot-copy">© 2025 <span>Odile Abimana</span> · Kirkland, WA · Built with curiosity.</div>
+        <nav class="foot-links">
+          <a href="#about">About</a>
+          <a href="#work">Work</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
 
-// ── Work tabs ──
-function switchWork(id, btn) {
-  document.querySelectorAll('.w-panel').forEach(p => p.classList.remove('on'));
-  document.querySelectorAll('.w-tab').forEach(t => t.classList.remove('on'));
-  document.getElementById('w-' + id).classList.add('on');
-  btn.classList.add('on');
-}
+  <!-- JS -->
+  <script>
+    // ── Nav scroll ──
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => nav.classList.toggle('stuck', window.scrollY > 40), { passive: true });
 
-// ── Project expand ──
-function toggleExpand(id, btn) {
-  const el = document.getElementById(id);
-  const open = el.classList.toggle('open');
-  if (id === 'yt-x') btn.textContent = open ? 'Hide ↑' : 'View Details ↓';
-  else btn.textContent = open ? 'Hide ↑' : 'Details ↓';
-}
-
-// ── Scroll reveal ──
-const obs = new IntersectionObserver((entries) => {
-  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); obs.unobserve(e.target); } });
-}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-document.querySelectorAll('.reveal,.reveal-l,.reveal-r').forEach(el => obs.observe(el));
-
-// ── Active nav ──
-const secEls = document.querySelectorAll('section[id]');
-const navAs = document.querySelectorAll('.nav-links a');
-const secObs = new IntersectionObserver((entries) => {
-  entries.forEach(e => {
-    if (e.isIntersecting) {
-      navAs.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
-    }
-  });
-}, { threshold: 0.4 });
-secEls.forEach(s => secObs.observe(s));
-
-// ── Contact form ──
-async function handleForm(e) {
-  e.preventDefault();
-  const form = e.target;
-  const btn = form.querySelector('button[type="submit"]');
-  const ok = document.getElementById('fok');
-  btn.textContent = 'Sending...'; btn.disabled = true;
-  try {
-    const res = await fetch('https://formspree.io/f/xnjyyydl', {
-      method: 'POST', headers: { 'Accept': 'application/json' }, body: new FormData(form)
+    // ── Mobile nav ──
+    const hamBtn = document.getElementById('hamBtn');
+    const mobNav = document.getElementById('mob-nav');
+    hamBtn.addEventListener('click', () => {
+      mobNav.classList.toggle('open');
+      document.body.style.overflow = mobNav.classList.contains('open') ? 'hidden' : '';
     });
-    if (res.ok) { ok.textContent = '✓ Message sent! I\'ll be in touch soon.'; ok.style.display = 'block'; form.reset(); }
-    else { ok.textContent = '⚠ Something went wrong. Email me directly.'; ok.style.display = 'block'; }
-  } catch { ok.textContent = '⚠ Network error. Please email abimanaodile10@gmail.com'; ok.style.display = 'block'; }
-  btn.textContent = 'Send Message →'; btn.disabled = false;
-  setTimeout(() => { ok.style.display = 'none'; }, 6000);
-}
-</script>
+    function closeMob() { mobNav.classList.remove('open'); document.body.style.overflow = ''; }
+
+    // ── 3D headshot tilt on mouse move ──
+    const scene = document.getElementById('sceneInner');
+    const isMobile = () => window.innerWidth <= 768;
+
+    document.addEventListener('mousemove', (e) => {
+      if (isMobile() || !scene) return;
+      const rect = scene.closest('.hero-scene').getBoundingClientRect();
+      const cx = rect.left + rect.width / 2;
+      const cy = rect.top + rect.height / 2;
+      const dx = (e.clientX - cx) / (rect.width / 2);
+      const dy = (e.clientY - cy) / (rect.height / 2);
+      const rotX = dy * -12;
+      const rotY = dx * 12;
+      scene.style.transform = `rotateX(${rotX}deg) rotateY(${rotY}deg)`;
+    });
+
+    document.addEventListener('mouseleave', () => {
+      if (scene) scene.style.transform = 'rotateX(0deg) rotateY(0deg)';
+    });
+
+    // ── Skill tabs ──
+    function switchSkill(id, btn) {
+      document.querySelectorAll('.sk-panel').forEach(p => p.classList.remove('on'));
+      document.querySelectorAll('.sk-tab').forEach(t => t.classList.remove('on'));
+      document.getElementById('sk-' + id).classList.add('on');
+      btn.classList.add('on');
+    }
+
+    // ── Work tabs ──
+    function switchWork(id, btn) {
+      document.querySelectorAll('.w-panel').forEach(p => p.classList.remove('on'));
+      document.querySelectorAll('.w-tab').forEach(t => t.classList.remove('on'));
+      document.getElementById('w-' + id).classList.add('on');
+      btn.classList.add('on');
+    }
+
+    // ── Project expand ──
+    function toggleExpand(id, btn) {
+      const el = document.getElementById(id);
+      const open = el.classList.toggle('open');
+      if (id === 'yt-x') btn.textContent = open ? 'Hide ↑' : 'View Details ↓';
+      else btn.textContent = open ? 'Hide ↑' : 'Details ↓';
+    }
+
+    // ── Scroll reveal ──
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); obs.unobserve(e.target); } });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+    document.querySelectorAll('.reveal,.reveal-l,.reveal-r').forEach(el => obs.observe(el));
+
+    // ── Active nav ──
+    const secEls = document.querySelectorAll('section[id]');
+    const navAs = document.querySelectorAll('.nav-links a');
+    const secObs = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          navAs.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+        }
+      });
+    }, { threshold: 0.4 });
+    secEls.forEach(s => secObs.observe(s));
+
+    // ── Contact form ──
+    async function handleForm(e) {
+      e.preventDefault();
+      const form = e.target;
+      const btn = form.querySelector('button[type="submit"]');
+      const ok = document.getElementById('fok');
+      btn.textContent = 'Sending...'; btn.disabled = true;
+      try {
+        const res = await fetch('https://formspree.io/f/xnjyyydl', {
+          method: 'POST', headers: { 'Accept': 'application/json' }, body: new FormData(form)
+        });
+        if (res.ok) { ok.textContent = '✓ Message sent! I\'ll be in touch soon.'; ok.style.display = 'block'; form.reset(); }
+        else { ok.textContent = '⚠ Something went wrong. Email me directly.'; ok.style.display = 'block'; }
+      } catch { ok.textContent = '⚠ Network error. Please email abimanaodile10@gmail.com'; ok.style.display = 'block'; }
+      btn.textContent = 'Send Message →'; btn.disabled = false;
+      setTimeout(() => { ok.style.display = 'none'; }, 6000);
+    }
+  </script>
 </body>
+
 </html>
